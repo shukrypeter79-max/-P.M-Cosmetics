@@ -1,16 +1,28 @@
-# Introduction to GitHub
+# -P.M-Cosmetics (fork)
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+فورك من `shukrypeter102-arch/-P.M-Cosmetics`. **متقدّم 2 / متأخر 2** عن الأب.
 
-Hey shukrypeter102-arch!
+## اللي هنا فقط
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+| الكوميت | الإصلاح |
+|---|---|
+| `01a0157` | منع إتمام الدفع المزوّر، المبلغ من الأوردر |
+| `caf24ae` | فرض JWT + التحقق من `Bearer` |
 
-Remember, it's self-paced so feel free to take a break! ☕️
+## اللي هنا أقل من الفورك التاني
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/shukrypeter102-arch/-P.M-Cosmetics/issues/1)
+`apps/api/src/routes/auth.ts` هنا (2414 B) **أقدم** من نسخة
+`shukrypeter79-max/PMCOSMETICSHUB` (3362 B): مافيش `role: 'CUSTOMER'`
+مقفول، ولا bcrypt 12. والأب عنده `89f00d2` (إصلاح البناء و CI) اللي مش هنا،
+فالفورك ده لسه فيه `.github/workflows/webpack.yml` فاشل.
 
----
+## الحالة
 
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+- ناقص `prisma/schema.prisma` و`package.json` لكل تطبيق و`package-lock.json`
+  — البناء لا يمرّ.
+- `index.html` هنا صفحة تعريف مقفولة، مش قائمة أسعار.
 
+## الهوية
+
+- الماستر: `01277981581` / دولي `201277981581`
+- إنستجرام: [@pm_cosmetics1](https://www.instagram.com/pm_cosmetics1/)
